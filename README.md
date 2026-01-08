@@ -32,7 +32,8 @@ These sections use consistent HTML structure and shared CSS classes across multi
 - JavaScript (basic setup)
 
 ## Live Demo
-(Add Netlify deployment link here)
+https://get-ryze-redesign.netlify.app/
 
 ## GitHub Repository
-(Add GitHub repository link here)
+https://github.com/greeshmarani-yarragunta/get-ryze-redesign
+
